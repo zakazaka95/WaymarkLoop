@@ -1,0 +1,134 @@
+{
+  "calls": [
+    {
+      "actor": "owner",
+      "arguments": [
+        "0x2222222222222222222222222222222222222222",
+        "{\"destination\":\"Cafe\",\"entrances\":[\"J0\"],\"nodes\":{\"J0\":{\"LEFT\":\"GOAL\",\"RIGHT\":\"J1\",\"cost\":9},\"J1\":{\"LEFT\":\"J0\",\"RIGHT\":\"J2\",\"cost\":2},\"J2\":{\"LEFT\":\"J1\",\"RIGHT\":\"GOAL\",\"cost\":4}}}"
+      ],
+      "method": "register",
+      "readback_sha256": "4c0147c67df1359d317328e0919a912299677ed7878d624d3aeb7b9eb00482bd",
+      "return_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "verified": {
+        "status": "SURVEY"
+      }
+    },
+    {
+      "actor": "peer",
+      "arguments": [
+        0,
+        "a2e729c0784b3fdd658eda1941a0df9298f4577198393f21182b9bffabd699c2",
+        "{\"J0\":\"Cafe via either corridor. Turn left or right.\",\"J1\":\"For the Cafe turn left. Studios to the right.\",\"J2\":\"Turn right for the Cafe.\"}"
+      ],
+      "method": "survey",
+      "readback_sha256": "a23456d902080fa0bb280ba57aa3dcf1b88220a19451d07e056c95b85c616392",
+      "return_sha256": "933562e95bb1398853cabfecfb8e90b1569bb42077c0b1674c54593572b2e423",
+      "verified": {
+        "report.before": {
+          "kind": "LOOP",
+          "path": [
+            "J0",
+            "J1",
+            "J0"
+          ]
+        },
+        "report.order": {
+          "cost": 2,
+          "edits": {
+            "J1": "RIGHT"
+          },
+          "max_turns": 3
+        },
+        "status": "REPAIR"
+      }
+    },
+    {
+      "actor": "owner",
+      "arguments": [
+        0,
+        "933562e95bb1398853cabfecfb8e90b1569bb42077c0b1674c54593572b2e423"
+      ],
+      "method": "commission",
+      "readback_sha256": "8e761c296607603217fef97b1426563d526796e45e1c42617779c1fa1a7f913a",
+      "return_sha256": "17f22c4a4e653b9a6e3a0b8b05922abb42fa448a32318197d4895d0f6b135f76",
+      "verified": {
+        "status": "ORDERED"
+      }
+    }
+  ],
+  "contract": "WaymarkLoop",
+  "final_readback": {
+    "locked": {
+      "chain": 61997,
+      "contract": "0x4444444444444444444444444444444444444444",
+      "id": 0,
+      "owner": "0x1111111111111111111111111111111111111111",
+      "peer": "0x2222222222222222222222222222222222222222",
+      "plan": {
+        "destination": "Cafe",
+        "entrances": [
+          "J0"
+        ],
+        "nodes": {
+          "J0": {
+            "LEFT": "GOAL",
+            "RIGHT": "J1",
+            "cost": 9
+          },
+          "J1": {
+            "LEFT": "J0",
+            "RIGHT": "J2",
+            "cost": 2
+          },
+          "J2": {
+            "LEFT": "J1",
+            "RIGHT": "GOAL",
+            "cost": 4
+          }
+        }
+      },
+      "schema": "WaymarkLoop/1"
+    },
+    "map_hash": "a2e729c0784b3fdd658eda1941a0df9298f4577198393f21182b9bffabd699c2",
+    "order_hash": "933562e95bb1398853cabfecfb8e90b1569bb42077c0b1674c54593572b2e423",
+    "report": {
+      "ballot": {
+        "binding": "557fcb6d2f60688bd28de7c9050d064def227c8dbcb20515dc5a52f67d4cd1a4",
+        "labels": {
+          "J0": "BOTH",
+          "J1": "LEFT",
+          "J2": "RIGHT"
+        },
+        "prompt_bytes": 852,
+        "prompt_sha256": "99d4ecbe363e88a9ef737e82887928bdc426801708828b164ebe38674dd0982f"
+      },
+      "before": {
+        "kind": "LOOP",
+        "path": [
+          "J0",
+          "J1",
+          "J0"
+        ]
+      },
+      "decision": "REPAIR",
+      "order": {
+        "cost": 2,
+        "edits": {
+          "J1": "RIGHT"
+        },
+        "max_turns": 3
+      }
+    },
+    "signs": {
+      "J0": "Cafe via either corridor. Turn left or right.",
+      "J1": "For the Cafe turn left. Studios to the right.",
+      "J2": "Turn right for the Cafe."
+    },
+    "status": "ORDERED"
+  },
+  "fixture_sha256": "d18167fca1e87962aaf0450a22245b94680e0bd6b2de6481e09ead9cce0ea453",
+  "model_calls": 2,
+  "scope": "LOCAL ONLY. Synthetic addresses and fixed classifications. No chain or live model.",
+  "source_sha256": "fef43a6fc441dfa4373d369bf3bcfd8bc22e6b839c0eebdddae1a2ffcaec2f87",
+  "view": "get_map"
+}

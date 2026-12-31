@@ -1,0 +1,392 @@
+{
+  "name": "WaymarkLoop",
+  "sourceSha256": "fef43a6fc441dfa4373d369bf3bcfd8bc22e6b839c0eebdddae1a2ffcaec2f87",
+  "fixtureSha256": "d18167fca1e87962aaf0450a22245b94680e0bd6b2de6481e09ead9cce0ea453",
+  "chainId": 61997,
+  "transactions": {
+    "deployment": {
+      "hash": "0xbc27ea907ccde464ec082a143ec7db35bb10c3875a7e4db09ffff4b6521f81b9",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xbc27ea907ccde464ec082a143ec7db35bb10c3875a7e4db09ffff4b6521f81b9",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0xC2EFe556C3923D9914F15F06110C85EBfF41c9A9",
+      "recipient": "0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:21:23.889452+00:00"
+    },
+    "step-1-register": {
+      "hash": "0x97593b21b046792c04a0b761f1ea5e843c5263f89594207fcbcbddf564e7d631",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x97593b21b046792c04a0b761f1ea5e843c5263f89594207fcbcbddf564e7d631",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0xC2EFe556C3923D9914F15F06110C85EBfF41c9A9",
+      "recipient": "0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:21:51.195024+00:00"
+    },
+    "step-2-survey": {
+      "hash": "0x7e646b5dd2478fe938df8e33122d88fa767748991ba97d08a2cc3d19a2461d3d",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x7e646b5dd2478fe938df8e33122d88fa767748991ba97d08a2cc3d19a2461d3d",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x740d7be32b27B6c933291E6358CF8f899AA0e6f7",
+      "recipient": "0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:22:25.360818+00:00"
+    },
+    "step-3-commission": {
+      "hash": "0xd5b0cd64e0164cf458ca61caf9377495c2ac02f230f0216e77ad950326806cd9",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xd5b0cd64e0164cf458ca61caf9377495c2ac02f230f0216e77ad950326806cd9",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0xC2EFe556C3923D9914F15F06110C85EBfF41c9A9",
+      "recipient": "0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:23:18.298274+00:00"
+    }
+  },
+  "steps": [
+    {
+      "key": "step-1-register",
+      "actor": "owner",
+      "method": "register",
+      "arguments": [
+        "0x740d7be32b27B6c933291E6358CF8f899AA0e6f7",
+        "{\"destination\":\"Cafe\",\"entrances\":[\"J0\"],\"nodes\":{\"J0\":{\"LEFT\":\"GOAL\",\"RIGHT\":\"J1\",\"cost\":9},\"J1\":{\"LEFT\":\"J0\",\"RIGHT\":\"J2\",\"cost\":2},\"J2\":{\"LEFT\":\"J1\",\"RIGHT\":\"GOAL\",\"cost\":4}}}"
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0xb4c8ff782ee6b2ab55b135a94195e83d0f48716d",
+          "id": 0,
+          "owner": "0xc2efe556c3923d9914f15f06110c85ebff41c9a9",
+          "peer": "0x740d7be32b27b6c933291e6358cf8f899aa0e6f7",
+          "plan": {
+            "destination": "Cafe",
+            "entrances": [
+              "J0"
+            ],
+            "nodes": {
+              "J0": {
+                "LEFT": "GOAL",
+                "RIGHT": "J1",
+                "cost": 9
+              },
+              "J1": {
+                "LEFT": "J0",
+                "RIGHT": "J2",
+                "cost": 2
+              },
+              "J2": {
+                "LEFT": "J1",
+                "RIGHT": "GOAL",
+                "cost": 4
+              }
+            }
+          },
+          "schema": "WaymarkLoop/1"
+        },
+        "map_hash": "09363a7ef046755b2ffe2015edbc12b60b4140b9fbb32cb69f867e19540ea1a5",
+        "status": "SURVEY"
+      }
+    },
+    {
+      "key": "step-2-survey",
+      "actor": "peer",
+      "method": "survey",
+      "arguments": [
+        0,
+        "09363a7ef046755b2ffe2015edbc12b60b4140b9fbb32cb69f867e19540ea1a5",
+        "{\"J0\":\"Cafe via either corridor. Turn left or right.\",\"J1\":\"For the Cafe turn left. Studios to the right.\",\"J2\":\"Turn right for the Cafe.\"}"
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0xb4c8ff782ee6b2ab55b135a94195e83d0f48716d",
+          "id": 0,
+          "owner": "0xc2efe556c3923d9914f15f06110c85ebff41c9a9",
+          "peer": "0x740d7be32b27b6c933291e6358cf8f899aa0e6f7",
+          "plan": {
+            "destination": "Cafe",
+            "entrances": [
+              "J0"
+            ],
+            "nodes": {
+              "J0": {
+                "LEFT": "GOAL",
+                "RIGHT": "J1",
+                "cost": 9
+              },
+              "J1": {
+                "LEFT": "J0",
+                "RIGHT": "J2",
+                "cost": 2
+              },
+              "J2": {
+                "LEFT": "J1",
+                "RIGHT": "GOAL",
+                "cost": 4
+              }
+            }
+          },
+          "schema": "WaymarkLoop/1"
+        },
+        "map_hash": "09363a7ef046755b2ffe2015edbc12b60b4140b9fbb32cb69f867e19540ea1a5",
+        "order_hash": "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594",
+        "report": {
+          "ballot": {
+            "binding": "2e685f0432b79eedcd685827907d2667735a2927fdd6ee7d140f870b4587c917",
+            "labels": {
+              "J0": "BOTH",
+              "J1": "LEFT",
+              "J2": "RIGHT"
+            },
+            "prompt_bytes": 852,
+            "prompt_sha256": "99d4ecbe363e88a9ef737e82887928bdc426801708828b164ebe38674dd0982f"
+          },
+          "before": {
+            "kind": "LOOP",
+            "path": [
+              "J0",
+              "J1",
+              "J0"
+            ]
+          },
+          "decision": "REPAIR",
+          "order": {
+            "cost": 2,
+            "edits": {
+              "J1": "RIGHT"
+            },
+            "max_turns": 3
+          }
+        },
+        "signs": {
+          "J0": "Cafe via either corridor. Turn left or right.",
+          "J1": "For the Cafe turn left. Studios to the right.",
+          "J2": "Turn right for the Cafe."
+        },
+        "status": "REPAIR"
+      }
+    },
+    {
+      "key": "step-3-commission",
+      "actor": "owner",
+      "method": "commission",
+      "arguments": [
+        0,
+        "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594"
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0xb4c8ff782ee6b2ab55b135a94195e83d0f48716d",
+          "id": 0,
+          "owner": "0xc2efe556c3923d9914f15f06110c85ebff41c9a9",
+          "peer": "0x740d7be32b27b6c933291e6358cf8f899aa0e6f7",
+          "plan": {
+            "destination": "Cafe",
+            "entrances": [
+              "J0"
+            ],
+            "nodes": {
+              "J0": {
+                "LEFT": "GOAL",
+                "RIGHT": "J1",
+                "cost": 9
+              },
+              "J1": {
+                "LEFT": "J0",
+                "RIGHT": "J2",
+                "cost": 2
+              },
+              "J2": {
+                "LEFT": "J1",
+                "RIGHT": "GOAL",
+                "cost": 4
+              }
+            }
+          },
+          "schema": "WaymarkLoop/1"
+        },
+        "map_hash": "09363a7ef046755b2ffe2015edbc12b60b4140b9fbb32cb69f867e19540ea1a5",
+        "order_hash": "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594",
+        "report": {
+          "ballot": {
+            "binding": "2e685f0432b79eedcd685827907d2667735a2927fdd6ee7d140f870b4587c917",
+            "labels": {
+              "J0": "BOTH",
+              "J1": "LEFT",
+              "J2": "RIGHT"
+            },
+            "prompt_bytes": 852,
+            "prompt_sha256": "99d4ecbe363e88a9ef737e82887928bdc426801708828b164ebe38674dd0982f"
+          },
+          "before": {
+            "kind": "LOOP",
+            "path": [
+              "J0",
+              "J1",
+              "J0"
+            ]
+          },
+          "decision": "REPAIR",
+          "order": {
+            "cost": 2,
+            "edits": {
+              "J1": "RIGHT"
+            },
+            "max_turns": 3
+          }
+        },
+        "signs": {
+          "J0": "Cafe via either corridor. Turn left or right.",
+          "J1": "For the Cafe turn left. Studios to the right.",
+          "J2": "Turn right for the Cafe."
+        },
+        "status": "ORDERED"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "method": "follow",
+      "arguments": [
+        0,
+        "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594",
+        "{}"
+      ],
+      "readback": {
+        "kind": "LOOP",
+        "path": [
+          "J0",
+          "J1",
+          "J0"
+        ]
+      }
+    },
+    {
+      "method": "follow",
+      "arguments": [
+        0,
+        "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594",
+        "{\"J1\":\"RIGHT\"}"
+      ],
+      "readback": {
+        "kind": "REACHES",
+        "max_turns": 3
+      }
+    }
+  ],
+  "state": "VERIFIED",
+  "actors": {
+    "owner": "0xC2EFe556C3923D9914F15F06110C85EBfF41c9A9",
+    "peer": "0x740d7be32b27B6c933291E6358CF8f899AA0e6f7"
+  },
+  "contractAddress": "0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0xB4C8FF782ee6b2aB55B135A94195e83d0f48716D",
+  "deployedSourceRawSha256": "fef43a6fc441dfa4373d369bf3bcfd8bc22e6b839c0eebdddae1a2ffcaec2f87",
+  "deployedSourceNormalizedSha256": "bfb89f686e917d9603f30dfe5ade6952d0a3e26da019d717dd826ff9e30d873f",
+  "sourceByteIdentical": true,
+  "matchingDeployedSource": true,
+  "testnetOnly": true,
+  "network": "GenLayer Studio Devnet",
+  "transactionValue": "0",
+  "view": "get_map",
+  "finalState": {
+    "locked": {
+      "chain": 61997,
+      "contract": "0xb4c8ff782ee6b2ab55b135a94195e83d0f48716d",
+      "id": 0,
+      "owner": "0xc2efe556c3923d9914f15f06110c85ebff41c9a9",
+      "peer": "0x740d7be32b27b6c933291e6358cf8f899aa0e6f7",
+      "plan": {
+        "destination": "Cafe",
+        "entrances": [
+          "J0"
+        ],
+        "nodes": {
+          "J0": {
+            "LEFT": "GOAL",
+            "RIGHT": "J1",
+            "cost": 9
+          },
+          "J1": {
+            "LEFT": "J0",
+            "RIGHT": "J2",
+            "cost": 2
+          },
+          "J2": {
+            "LEFT": "J1",
+            "RIGHT": "GOAL",
+            "cost": 4
+          }
+        }
+      },
+      "schema": "WaymarkLoop/1"
+    },
+    "map_hash": "09363a7ef046755b2ffe2015edbc12b60b4140b9fbb32cb69f867e19540ea1a5",
+    "order_hash": "cd4696d1d68b6a34e586495b01063e316eb8c4eacf7987c864153d314b9f9594",
+    "report": {
+      "ballot": {
+        "binding": "2e685f0432b79eedcd685827907d2667735a2927fdd6ee7d140f870b4587c917",
+        "labels": {
+          "J0": "BOTH",
+          "J1": "LEFT",
+          "J2": "RIGHT"
+        },
+        "prompt_bytes": 852,
+        "prompt_sha256": "99d4ecbe363e88a9ef737e82887928bdc426801708828b164ebe38674dd0982f"
+      },
+      "before": {
+        "kind": "LOOP",
+        "path": [
+          "J0",
+          "J1",
+          "J0"
+        ]
+      },
+      "decision": "REPAIR",
+      "order": {
+        "cost": 2,
+        "edits": {
+          "J1": "RIGHT"
+        },
+        "max_turns": 3
+      }
+    },
+    "signs": {
+      "J0": "Cafe via either corridor. Turn left or right.",
+      "J1": "For the Cafe turn left. Studios to the right.",
+      "J2": "Turn right for the Cafe."
+    },
+    "status": "ORDERED"
+  },
+  "demo": "Public synthetic case 0. Contract calls use only the listed inputs. Consensus labels and states were read from Studio.",
+  "basicPathSuccessful": true,
+  "verifiedAt": "2026-12-31T07:24:02.477Z"
+}

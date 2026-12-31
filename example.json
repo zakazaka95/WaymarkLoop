@@ -1,0 +1,91 @@
+{
+  "contract": "WaymarkLoop",
+  "view": "get_map",
+  "scenario": "Two arrows offer the café. The left route works, but the right route can loop forever.",
+  "inputs": {
+    "floor": {
+      "destination": "Cafe",
+      "entrances": [
+        "J0"
+      ],
+      "nodes": {
+        "J0": {
+          "LEFT": "GOAL",
+          "RIGHT": "J1",
+          "cost": 9
+        },
+        "J1": {
+          "LEFT": "J0",
+          "RIGHT": "J2",
+          "cost": 2
+        },
+        "J2": {
+          "LEFT": "J1",
+          "RIGHT": "GOAL",
+          "cost": 4
+        }
+      }
+    },
+    "signs": {
+      "J0": "Cafe via either corridor. Turn left or right.",
+      "J1": "For the Cafe turn left. Studios to the right.",
+      "J2": "Turn right for the Cafe."
+    }
+  },
+  "labels": {
+    "J0": "BOTH",
+    "J1": "LEFT",
+    "J2": "RIGHT"
+  },
+  "steps": [
+    {
+      "actor": "owner",
+      "method": "register",
+      "args": [
+        "$peer",
+        ":floor"
+      ],
+      "expect": {
+        "status": "SURVEY"
+      }
+    },
+    {
+      "actor": "peer",
+      "method": "survey",
+      "args": [
+        0,
+        "@map_hash",
+        ":signs"
+      ],
+      "expect": {
+        "status": "REPAIR",
+        "report.before": {
+          "kind": "LOOP",
+          "path": [
+            "J0",
+            "J1",
+            "J0"
+          ]
+        },
+        "report.order": {
+          "edits": {
+            "J1": "RIGHT"
+          },
+          "cost": 2,
+          "max_turns": 3
+        }
+      }
+    },
+    {
+      "actor": "owner",
+      "method": "commission",
+      "args": [
+        0,
+        "@order_hash"
+      ],
+      "expect": {
+        "status": "ORDERED"
+      }
+    }
+  ]
+}

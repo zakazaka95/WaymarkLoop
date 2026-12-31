@@ -1,0 +1,28 @@
+{
+  "contract": "WaymarkLoop",
+  "failures": 0,
+  "passed": 12,
+  "scope": "Local unit tests with deterministic model fixtures",
+  "sha256": {
+    "WaymarkLoop.py": "fef43a6fc441dfa4373d369bf3bcfd8bc22e6b839c0eebdddae1a2ffcaec2f87",
+    "check_tests.py": "2b9a74cc8798e9cec179e3352bafb9692a0d6d1194089b427635c790eb3c699d",
+    "example.json": "d18167fca1e87962aaf0450a22245b94680e0bd6b2de6481e09ead9cce0ea453",
+    "local_demo.py": "3c65db43afe73539e73a9f669a33df02a2f90a99c210d3b97afe705769d2eed6",
+    "test_contract.py": "bccb23cc7d628258c9e7a9e1dee1151ce9add1d2af716e100732dcb89b9812fd"
+  },
+  "skips": 0,
+  "tests": [
+    "test_contract.WaymarkLoopTests.test_complete_prompt_or_reject_before_model_call",
+    "test_contract.WaymarkLoopTests.test_enumerate_all_small_maps_against_finite_walks",
+    "test_contract.WaymarkLoopTests.test_malformed_and_missing_ballots_never_commit",
+    "test_contract.WaymarkLoopTests.test_malformed_map_and_missing_signs",
+    "test_contract.WaymarkLoopTests.test_no_exit_even_with_edits",
+    "test_contract.WaymarkLoopTests.test_reproducible_walkthrough",
+    "test_contract.WaymarkLoopTests.test_shortest_looking_route_can_hide_loop",
+    "test_contract.WaymarkLoopTests.test_six_junction_full_prompt_and_longest_dead_end",
+    "test_contract.WaymarkLoopTests.test_unknown_is_a_stop_even_if_turns_lead_to_goal",
+    "test_contract.WaymarkLoopTests.test_unreachable_broken_branch_needs_no_work",
+    "test_contract.WaymarkLoopTests.test_validator_rebuilds_labels_and_commitment",
+    "test_contract.WaymarkLoopTests.test_wrong_operator_changed_order_and_repeat"
+  ]
+}

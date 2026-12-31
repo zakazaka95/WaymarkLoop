@@ -1,0 +1,98 @@
+{
+  "contract": "WaymarkLoop",
+  "interface": {
+    "ctor": {
+      "kwparams": {},
+      "params": []
+    },
+    "methods": {
+      "commission": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "order_hash",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "dict"
+      },
+      "follow": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "order_hash",
+            "string"
+          ],
+          [
+            "edits_json",
+            "string"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "get_map": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "register": {
+        "kwparams": {},
+        "params": [
+          [
+            "surveyor",
+            "string"
+          ],
+          [
+            "map_json",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "int"
+      },
+      "survey": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "map_hash",
+            "string"
+          ],
+          [
+            "signs_json",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "dict"
+      }
+    }
+  },
+  "scope": "Local SDK schema and return serialization checks",
+  "verified_views": [
+    "follow",
+    "get_map"
+  ]
+}
